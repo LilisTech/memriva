@@ -6,7 +6,7 @@ Memriva 的 Rust 客户端库与官方二进制分发：源码目录仅含客户
 
 ```toml
 [dependencies]
-memriva-sdk = { git = "https://github.com/LilisTech/memriva", tag = "v0.63.5" }
+memriva-sdk = { git = "https://github.com/LilisTech/memriva", branch = "main" }
 ```
 
 ## 最小用法
@@ -23,7 +23,7 @@ let client: Arc<MemrivaClient> = MemrivaClient::spawn(&config)?;
 
 ## 二进制下载
 
-可执行文件见仓库 [Releases](../../releases)，每个发行版本提供单文件 `memriva.exe` 及其 SHA-256 校验值。
+可执行文件见仓库 [Releases](../../releases)，最新二进制固定下载地址：`https://github.com/LilisTech/memriva/releases/latest/download/memriva.exe`（发布说明附 SHA-256 校验值）。
 
 ## 许可
 
